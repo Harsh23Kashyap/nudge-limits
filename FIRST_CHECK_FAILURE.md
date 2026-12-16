@@ -1,0 +1,3 @@
+# First independent checker failure
+
+Initial run exited 1: closed_form_derivative discrepancy 5.916244312167409. Collector outputs were saved and committed before aggregate inspection. The checker contained two algebra errors: full derivative was written s²/5 instead of 2s²/5 (the paper's s=2 example is 8/5), and the sin(x)sin(2x) cross coefficient omitted a factor two on the b term. Correcting these identities does not alter the collector, case grid or first result bytes. The protocol's same derivative typo is amended here. This is a validation correction, not a positive research finding. No outcomes were tuned or cases removed.

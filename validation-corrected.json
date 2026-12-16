@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "pairs": 850,
+  "maximum_absolute_errors": {
+    "closed_form_derivative": 4.993427182853338e-08,
+    "midpoint_derivative": 3.745070564775688e-08,
+    "trapezoid_derivative": 5.6176057583456895e-08,
+    "finite_gain": 6.293492382791754e-08
+  }
+}

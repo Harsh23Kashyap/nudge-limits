@@ -1,0 +1,13 @@
+{
+  "base_populations": 170,
+  "response_cap_pairs": 850,
+  "quadrature_points": 8192,
+  "harmful_derivatives": {
+    "unmodified": 0,
+    "clipped": 162,
+    "rescaled": 0,
+    "zero": 0
+  },
+  "bounded_method_domain_violations": 0,
+  "finite_step_rows": 23800
+}
